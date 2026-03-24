@@ -1,4 +1,4 @@
-package com.example.profile_app.Modal;
+package com.example.profile_app.modal;
 
 import jakarta.persistence.*;
 
